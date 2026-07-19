@@ -1,0 +1,14 @@
+{
+  "name": "socialsphere-backend",
+  "version": "1.0.0",
+  "description": "Backend for SocialSphere",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+

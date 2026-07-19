@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSphere</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+        <i class="fa-solid fa-globe"></i>
+        <span>SocialSphere</span>
+    </div>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search posts...">
+
+        <i class="fas fa-search"></i>
+    </div>
+
+    <div class="nav-icons">
+
+        <i class="fa-solid fa-house"></i>
+
+        <i class="fa-regular fa-bell"></i>
+
+        <i class="fa-regular fa-envelope"></i>
+
+        <button class="logout-btn" onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- ================= MAIN ================= -->
+
+<main class="container">
+
+    <!-- LEFT -->
+
+    <aside class="left-sidebar">
+
+        <div class="profile-card">
+
+            <img src="https://i.pravatar.cc/100" alt="Profile">
+
+            <h3>John Doe</h3>
+
+            <p>Frontend Developer</p>
+
+        </div>
+
+        <ul>
+
+            <li><i class="fa-solid fa-user"></i> Profile</li>
+
+            <li><i class="fa-solid fa-users"></i> Friends</li>
+
+            <li><i class="fa-solid fa-image"></i> Photos</li>
+
+            <li><i class="fa-solid fa-video"></i> Videos</li>
+
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+
+        </ul>
+
+    </aside>
+
+    <!-- FEED -->
+
+    <section class="feed">
+
+        <div class="create-post">
+
+            <textarea
+                id="postInput"
+                placeholder="What's on your mind?"></textarea>
+
+            <button onclick="addPost()">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+                Post
+
+            </button>
+
+        </div>
+
+        <div id="posts"></div>
+
+    </section>
+
+    <!-- RIGHT -->
+
+    <aside class="right-sidebar">
+
+        <h3>Trending</h3>
+
+        <div class="trend">#WebDevelopment</div>
+        <div class="trend">#JavaScript</div>
+        <div class="trend">#NodeJS</div>
+        <div class="trend">#MongoDB</div>
+        <div class="trend">#OpenAI</div>
+
+        <br>
+
+        <h3>Suggested Friends</h3>
+
+        <div class="friend">
+            <img src="https://i.pravatar.cc/41" alt="Alice">
+            <span>Alice</span>
+            <button>Follow</button>
+        </div>
+
+        <div class="friend">
+            <img src="https://i.pravatar.cc/42" alt="Bob">
+            <span>Bob</span>
+            <button>Follow</button>
+        </div>
+
+        <div class="friend">
+            <img src="https://i.pravatar.cc/43" alt="Emma">
+            <span>Emma</span>
+            <button>Follow</button>
+        </div>
+
+    </aside>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
